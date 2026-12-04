@@ -9,8 +9,7 @@ python run_gui.py        # or: python -m todo gui
 ```
 On some Linux distros you need Tkinter first: `sudo apt install python3-tk`.
 
-Features: add/edit/delete tasks, priorities, due dates, tags, filter, sort,
-live search, overdue highlighting, double-click to toggle done, CSV export.
+
 
 ## CLI
 ```bash
